@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+    <h1>National University Admission 2025 - Application Portal</h1>
+    <p>welcome to the <b>national university</b> online admission system. Befoore you start, realall <span>Application Guidelines</span> carefully. All details must be <mark>accurate and verifiable.</mark></p>
+    </div>
+
+    <div>
+        <h1>Application guidelines</h1>
+        <ul>
+            <li>All field marked wth * are mandatory.</li>
+            <li>Date of Birth must be before 2007-01-01.</li>
+            <li>Upload only <strong>JPG</strong> or <strong> PNG</strong> documents. </li>
+            <li>Ensure marks entered ar between 0 and 100.</li>
+            <li>Incorrect information will lead to rejection.</li>
+            <li>Use official details that match your school records.</li>
+        </ul>
+    </div>
+    <div>
+        <h1>Program Fee Structure</h1>
+        <table border="1">
+
+            <tr>
+            <th>Program</th>
+            <th>Type</th>
+            <th>Duration</th>
+            <th>Annual Fee</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech (Computer Sscience)</td>
+                <td>Ungraduated</td>
+                <td>4 Years</td>
+                <td>Rs. 1,20,000</td>
+            </tr>
+
+            <tr>
+                <td>BBA(Buisness Administration)</td>
+                <td>Ungraduated</td>
+                <td>3 Years</td>
+                <td>Rs. 1,20,000</td>
+            </tr>
+
+            <tr>
+                <td>MBA(Management)</td>
+                <td>Postgraduated</td>
+                <td>2 Years</td>
+                <td>Rs. 1,20,000</td>
+            </tr>
+
+            <tr>
+                <td>M.Tech(Data Science)</td>
+                <td>Postgraduated</td>
+                <td>2 Years</td>
+                <td>Rs. 1,20,000</td>
+            </tr>
+        </table>
+    </div>
+
+    <div>
+        <h1>Admission Application form</h1>
+        <form action="">
+
+            <fieldset>
+                <legend>Personal details</legend>
+
+                <label for="fn">Full Name *</label> <br>
+                <input type="text" id="fn"  placeholder="Enter your Full Name" > <br><br>
+
+                <label for="Email">Email Address *</label> <br>
+                <input type="email" id="email" placeholder="example@mail.com" required> <br><br>
+
+                <label for="phno">Phone Number *</label> <br>
+                <input type="number" id="phno" placeholder="10-digit number" required> <br><br>
+
+                <label for="dob">Date of Birth *</label> <br>
+                <input type="date" id="dob"  required> <br><br>
+
+                <label for="ad">Permanent Address *</label> <br>
+                <textarea name="" id="ad" placeholder="Enter your complete address"></textarea> <br><br>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Details</legend>
+                <label for="">Highest Qualification *</label> <br>
+                <select name="" id="">
+                    <option value="">-- Select Qualification --</option>
+                    <option value="">Undergrauate</option>
+                    <option value="">Postgraduate</option><br><br>
+                </select> <br><br>
+
+                <label for="pp">Percentage/ CGPA *</label><br>
+                    <input type="number" id="pp"><br><br>
+
+                    <label for="photo">Upload Passport Photo (JPG Only) *</label><br>
+                    <input type="file" id="photo"><br><br>
+
+                    <label for="marksheet">Upload Marksheet (PDF Only) *</label>
+                    <input type="file" id="marksheet">
+            </fieldset>
+
+
+            <fieldset>
+                <legend>Program Preferences</legend>
+                <label for="">Program Type*</label><br>
+                <input type="radio" name="r">Undergraduated(UG)
+                <input type="radio" name="r" id="">Postgraduated(Pg) <br><br>
+                
+            </fieldset>
+        </form>
+    </div>
+
+
+</body>
+</html>

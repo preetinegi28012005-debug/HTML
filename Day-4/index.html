@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <form action="" method="get" onsubmit="alert('Hiii')">
+        <!-- In action, we pass url where  data store -->
+        <!-- method tell way to send data
+        get - decrypted data, not secure bcz data visible in url 
+        post - encrypted data -->
+
+        <!-- for and id value must same: conneect label and input with each other -->
+        <label for="fName">First Name</label>
+        <input type="text" id="fName" required> <br> <br>
+        <!-- value give by default value that can change -->
+        <!-- when we use readonly then by default data of  value can't be change -->
+        <input type="text" placeholder="Last name" value="html tag" readonly required> <br> <br>
+
+        <label>Email</label>
+        <input type="email"> <br><br>
+        <label for="pass">Enter Password</label>
+        <input type="password" id="pass"> <br><br>
+
+        <input type="date"> <br><br>
+
+        <!-- in tel, can write anything -->
+        <input type="tel" name="" id=""> <br>
+        <!-- in number, we typeonly number -->
+        <input type="number"> <br>
+
+        <!-- must add nae same then radio work properly -->
+        <input type="radio" name="g">male
+        <input type="radio" name="g" id="">female <br><br>
+
+        <!-- In checkbox we select multiple options whereas in radio can select only one option -->
+        <input type="checkbox">book
+        <input type="checkbox">pen
+        <input type="checkbox">marker <br><br>
+
+        <fieldset>
+            <legend>Not Used: only for knowledge</legend>
+            <!-- can add url -->
+            <input type="url">
+            <!-- can select color -->
+            <input type="color">
+            <!-- set the range -->
+            <input type="range">
+        </fieldset> <br><br>
+
+        <input type="file"> <br><br>
+
+        <label for="choose">Choose Subjects</label>
+        <select name="" id="choose">
+            <option value="">HTML</option>
+            <option value="">Java</option>
+            <option value="">SQL</option>
+        </select> <br><br>
+
+
+        <textarea name="" id="" rows="3" cols="4"></textarea> <br><br>
+
+        <input type="submit">
+        <!-- submit have already js feature but in button we need to add using onclick -->
+        <button>SUBMIT</button>
+        <input type="reset"> <br><br>
+
+        <fieldset>
+            <!-- fieldset help to seprate or classify using a border -->
+            <legend>Buttons</legend>
+            <!-- legend make text inside line or border of fieldset -->
+            <input type="submit">
+            <button>SUBMIT</button>
+            <input type="reset"> <br><br>
+        </fieldset>
+    </form>
+
+    <!-- name:  which data given to name is only visible -->
+
+
+    <!-- form validation attributes are important from interview point of view -->
+</body>
+
+</html>
